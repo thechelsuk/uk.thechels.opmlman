@@ -338,6 +338,7 @@ h1 {
 .foot nav { display: flex; flex-wrap: wrap; gap: 8px 22px; font-weight: 600; }
 .foot nav a { text-decoration: none; }
 .foot nav a:hover { text-decoration: underline; }
+.listing img { display: block; }
 .made { font-size: 14px; opacity: 0.8; }
 
 /* Narrow screens */
