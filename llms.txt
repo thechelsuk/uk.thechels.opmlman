@@ -6,7 +6,7 @@ Key facts:
 
 - Platform: iPhone and iPad (iOS/iPadOS 18 or later, including the iPhone Duo folded and unfolded), Mac (macOS 15 or later), and Apple Vision Pro (as the iPad app)
 - Price: free, with no ads and no tracking; an optional tip jar unlocks nothing
-- Privacy: no accounts or analytics; it only contacts the feeds the user asks it to check; collections sync through the user's own iCloud
+- Privacy: no accounts or analytics; it only contacts the publishers of the feeds the user asks it to check; collections sync through the user's own iCloud
 - Checking: only when the user taps Check; nothing runs in the background
 - Developer: Mat Benfield (thechelsuk), made in the UK
 
@@ -14,7 +14,7 @@ Key facts:
 
 - [OPMLMan website](https://opmlman.thechels.uk/): the official site
 - [OPMLMan on the App Store](https://apps.apple.com/gb/app/opmlman-feeds-manager/id6832117624?pt=127889770&ct=marketing&mt=8): free, for iPhone, iPad and Mac
-- [Privacy policy](https://thechels.uk/app/privacy): what the app does and does not collect
+- [Privacy policy](https://privacy.thechels.uk/): what the app does and does not collect
 - [Opiuml](https://opiuml.thechels.uk/): the podcast player from the same developer
 
 ## Features
